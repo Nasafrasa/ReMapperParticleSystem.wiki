@@ -21,7 +21,7 @@ PS.generator.amount = 1000; // The generator will produce 1000 particles over it
 
 ### `shape`
 
-The shape of the generator. `"Point"` creates particles from one point and fires them in any direction. `"Direction"` creates particles and fires them in one direction, however adjusting the `expansion` value expands the area of possible end points of each particle. `"Field"` creates particles in a field where each particle has its own start and end point within the specified area.
+The shape of the generator. `"Point"` creates particles from one point and fires them in any direction. `"Direction"` creates particles and fires them in one direction, however adjusting the `expansion` value expands the volume of possible end points of each particle. `"Field"` creates particles in a field where each particle has its own start and end point within the specified area.
 ```ts
 PS.generator.shape = "Direction"; // The generator's type will be set to "Direction"
 ```
@@ -33,25 +33,11 @@ The type of particles the generator produces, currently can only produce walls.
 PS.generator.type = "Wall"; // The generator will produce walls as particles
 ```
 
-### `position` (Redundant)
+### `scale`
 
-Sets the position of the generator by animating the position of the parent track of all particles.
+Sets the volume of where particles can be generated, does not work on the generator type `"Point"`.
 ```ts
-PS.generator.position = [0,0,20]; // The generator will have a position of [0,0,20]
-```
-
-### `rotation` (Redundant)
-
-Sets the rotation of the generator by animating the rotation of the parent track of all particles.
-```ts
-PS.generator.rotation = [-90,0,45]; // The generator will have a rotation of [-90,0,45]
-```
-
-### `scale` (Redundant)
-
-Sets the scale of the generator by animating the scale of the parent track of all particles.
-```ts
-PS.generator.scale = [10,5,10]; // The generator will have a scale of [10,5,10]
+PS.generator.scale = [10,5,10]; // The generator will spawn particles in a volume of [10,5,10]
 ```
 
 ### `expansion`
