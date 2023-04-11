@@ -30,7 +30,7 @@ PS.generator.shape = "Direction"; // The generator's type will be set to "Direct
 
 ### `type`
 
-The type of particles the generator produces, currently can only produce walls.
+The type of particles the generator produces, currently can only produce walls (`"Wall"`).
 ```ts
 PS.generator.type = "Wall"; // The generator will produce walls as particles
 ```
