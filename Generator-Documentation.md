@@ -1,3 +1,5 @@
+All of these properties change how the generator works and generates particles.
+
 ### `time`
 
 The time (in beats) when the generator starts generating particles.
