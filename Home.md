@@ -8,8 +8,8 @@ There are planned features for the future, such as:
 
 ### Documentation
 
-- [Generator]()
-- [Particle]()
+- [Generator](https://github.com/Nasafrasa/ReMapperParticleSystem/wiki/Generator-Documentation)
+- [Particle](https://github.com/Nasafrasa/ReMapperParticleSystem/wiki/Particle-Documentation)
 
 ### Example Effects
 
