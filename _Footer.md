@@ -1,1 +1,0 @@
-© nasafrasa 2023
