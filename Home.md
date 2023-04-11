@@ -6,6 +6,10 @@ There are planned features for the future, such as:
 - Random value for animations per particle
 - Note, Bomb, and Geometry support
 
+### Installation
+
+Placeholder text.
+
 ### Documentation
 
 - [Generator](https://github.com/Nasafrasa/ReMapperParticleSystem/wiki/Generator-Documentation)
