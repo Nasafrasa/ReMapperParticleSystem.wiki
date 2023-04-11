@@ -53,5 +53,5 @@ PS.generator.expansion = 5; // The generator will have an expansion value of 5
 
 Names the parent track of all particles, defaults to `"ParticleSystem"`. Use this when making more than one particle system in your map to avoid overlapping track names.
 ```ts
-PS.generator.name = "FirePS"; // The generator's parent track name will be set to "WaterPS".
+PS.generator.name = "FirePS"; // The generator's parent track name will be set to "FirePS".
 ```
