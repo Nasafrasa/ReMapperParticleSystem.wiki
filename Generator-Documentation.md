@@ -23,7 +23,7 @@ PS.generator.amount = 1000; // The generator will produce 1000 particles over it
 
 ### `shape`
 
-The shape of the generator. `"Point"` creates particles from one point and fires them in any direction. `"Direction"` creates particles and fires them in one direction, however adjusting the `expansion` value expands the volume of possible end points of each particle. `"Field"` creates particles in a field where each particle has its own start and end point within the specified area.
+The shape of the generator. `"Point"` creates particles from one point and fires them in any direction. `"Direction"` creates particles and fires them in one direction. `"Field"` creates particles in a field where each particle has its own start and end point within the specified area.
 ```ts
 PS.generator.shape = "Direction"; // The generator's type will be set to "Direction"
 ```
@@ -44,9 +44,9 @@ PS.generator.scale = [10,5,10]; // The generator will spawn particles in a volum
 
 ### `expansion`
 
-Expands (or shrinks if set to negative) the possible area particles can end in, only affects the generator if it's type is set to `"Direction"`.
+If the generator shape is `"Direction"`, `expansion` expands the possible area particles can end in. If the generator shape is `"Point"`, `expansion` expands the area where the particles start from. If the generator shape is `"Field"`, `expansion` currently does not affect anything.
 ```ts
-PS.generator.expansion = 5; // The generator will have an expansion area of 5
+PS.generator.expansion = 5; // The generator will have an expansion value of 5
 ```
 
 ### `name`
