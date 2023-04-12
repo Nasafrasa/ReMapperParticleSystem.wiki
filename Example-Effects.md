@@ -2,7 +2,21 @@ Here are a few pre-made effects I made using the particle system. These are mean
 
 ## Fire
 
-Placeholder text.
+```ts
+const fire = new ParticleSystem(0,100,600);
+fire.generator.name = "FirePS";
+fire.generator.shape = "Direction";
+fire.generator.scale = [0,0,0];
+fire.generator.position = [0.6,0,5];
+fire.generator.expansion = [3,0,0];
+fire.particle.life = 4;
+fire.particle.distance = 6;
+fire.particle.animate.color = [[1,1,1,1,0],[1,1,0,1,0.25],[1,0.5,0,1,0.5],[1,0,0,1,1]];
+fire.particle.animate.dissolve = [[1, 0.1], [1, 0.7], [0, 1]];
+fire.push(x => {
+    x.animate.localRotation = [[rand(0,180),rand(0,180),rand(0,180),0],[rand(0,180),rand(0,180),rand(0,180),1]]
+});
+```
 
 ## Rain
 
@@ -19,14 +33,14 @@ Placeholder text.
 ## Stars
 
 ```ts
-const stars = new ParticleSystem(0,0.02,400) // Creates a particle system at the time 0 and produces particles for 0.02 beats
+const stars = new ParticleSystem(0,0.02,400); // Creates a particle system at the time 0 and produces particles for 0.02 beats
 stars.generator.name = "StarsPS"; // Gives the name "StarsPS" to the parent track of all particles
 stars.generator.shape = "Sphere"; // Changes the generator shape to "Sphere"w
 stars.generator.expansion = 7500; // The starting position of the particles will be 7500 units from the center of the sphere
 stars.particle.distance = 7500; // The particles end 7500 units from the middle of the sphere
 stars.particle.life = 1000; // The particles will last for 1000 beats.
-stars.particle.animate.scale = [7.5,7.5,7.5] // The scale of each particle will be [7.5,7.5,7.5]
-stars.particle.animate.color = [100,100,100,100] // The scale of each particle will be [100,100,100,100]
+stars.particle.animate.scale = [7.5,7.5,7.5]; // The scale of each particle will be [7.5,7.5,7.5]
+stars.particle.animate.color = [100,100,100,100]; // The scale of each particle will be [100,100,100,100]
 stars.push(); // Make the particle system
 ```
 
