@@ -47,7 +47,7 @@ Placeholder text.
 ```ts
 const stars = new ParticleSystem(0,0.02,400); // Creates a particle system at the time 0 and produces particles for 0.02 beats
 stars.generator.name = "StarsPS"; // Gives the name "StarsPS" to the parent track of all particles
-stars.generator.shape = "Sphere"; // Changes the generator shape to "Sphere"w
+stars.generator.shape = "Sphere"; // Changes the generator shape to "Sphere"
 stars.generator.expansion = 7500; // The starting position of the particles will be 7500 units from the center of the sphere
 stars.particle.distance = 7500; // The particles end 7500 units from the middle of the sphere
 stars.particle.life = 1000; // The particles will last for 1000 beats.
