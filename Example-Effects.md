@@ -24,7 +24,19 @@ Placeholder text.
 
 ## Fireflies
 
-Placeholder text.
+```ts
+const fireflies = new ParticleSystem(0,100,1000);
+fireflies.generator.name = "FirefliesPS";
+fireflies.generator.shape = "Field";
+fireflies.generator.scale = [100,10,100];
+fireflies.generator.position = [0.6,0,50];
+fireflies.particle.life = 4;
+fireflies.particle.distance = 1;
+fireflies.particle.animate.dissolve = [[0,0],[1, 0.25], [1, 0.75], [0, 1]];
+fireflies.particle.animate.color = [[0,0,0,0,0],[10,10,0,10,0.5],[0,0,0,0,1]]
+fireflies.particle.animate.scale = [0.1,0.1,0.1]
+fireflies.push();
+```
 
 ## Rainbow Swirl
 
