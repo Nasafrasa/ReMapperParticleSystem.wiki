@@ -42,6 +42,20 @@ Sets the volume of where particles can be generated, does not work on the genera
 PS.generator.scale = [10,5,10]; // The generator will spawn particles in a volume of [10,5,10]
 ```
 
+### `position`
+
+Sets the position of the generator by moving the parent track.
+```ts
+PS.generator.position = [0,0,20]; // The generator will have a position of [0,0,20]
+```
+
+### `rotation`
+
+Sets the rotation of the generator by rotation the parent track.
+```ts
+PS.generator.rotation = [-45,0,0]; // The generator will have a rotation of [-45,0,0]
+```
+
 ### `expansion`
 
 If the generator shape is `"Direction"`, `expansion` expands the possible area particles can end in. If the generator shape is `"Sphere"`, `expansion` expands the area where the particles start from. If the generator shape is `"Field"`, `expansion` currently does not affect anything.
