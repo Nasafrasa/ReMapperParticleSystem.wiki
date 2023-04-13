@@ -23,7 +23,7 @@ fire.push(x => {
 Placeholder text.
 
 ## Fireflies
-
+How I made this fireflies effect is by starting off by making a `"Field"` particle system, this makes all particles in a specific region to spawn and despawn, which is what we want for this effect. So I set the scale of the generator to a large area for the particles to spawn in, and then center the generator far in front of the player. The lifespan of each particle will have to be relatively short, so I set each particle's lifespan to 4. After each particle will spawn, they will move 1 unit in an direction, along with a dissolve animation to fade the particles in, a color animation to animate the brightness of the fireflies, and set the scale of each particle to be small.
 ```ts
 const fireflies = new ParticleSystem(0,100,1000);
 fireflies.generator.name = "FirefliesPS";
