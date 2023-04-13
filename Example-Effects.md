@@ -40,7 +40,23 @@ fireflies.push();
 
 ## Rainbow Swirl
 
-Placeholder text.
+```ts
+const rSwirl = new ParticleSystem(0,100,1000)
+rSwirl.particle.distance = 5;
+rSwirl.generator.name = "RainbowSwirlPS"
+rSwirl.generator.shape = "Direction"
+rSwirl.generator.scale = [2,2,2]
+rSwirl.generator.position = [0,2,10]
+rSwirl.particle.animate.color = [[10,0,0,10,0],[0,10,0,10,0.333],[0,0,10,10,0.666],[10,0,0,10,1]]
+rSwirl.particle.animate.dissolve = [[0,0],[1,0.1],[1,0.75],[0,1]]
+rSwirl.particle.animate.scale = [[0,0,0,0],[2,2,2,0.5],[1,1,1,1]]
+rSwirl.particle.animate.rotation = [[0,0,0,0],[-90,-90,-90,1]]
+rSwirl.particle.animate.localRotation = [[0,0,0,0],[90,90,-90,0.5],[0,180,-180,1]]
+rSwirl.generator.expansion = [4,4,4];
+rSwirl.push(x => {
+    x.animate.position = [0,0,20]
+})
+```
 
 ## Stars
 For stars the generator had to produce all the stars instantly, though to prevent lag I set the duration that the generator produces for to 0.02. I set the generator shape to `"Sphere"` to create a sphere of randomly scattered particle around the player, and turn the expansion up to 7500 so the stars would spawn far away from the player. I set the distance of the stars to also 7500 so they won't move over time. I set the life of each particle to 1000, so that they will last 1000 beats before they disappear, and I made the scale of each star pretty big and turned up the color like crazy so you can see the stars since they're so far away. After these steps, I had myself a starry night sky!
