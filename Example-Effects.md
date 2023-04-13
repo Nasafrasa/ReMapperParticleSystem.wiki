@@ -58,4 +58,16 @@ stars.push(); // Make the particle system
 
 ## Explosion
 
-Placeholder text.
+```ts
+const explosion = new ParticleSystem(2,0.02,250);
+explosion.generator.name = "ExplosionPS";
+explosion.generator.shape = "Sphere";
+explosion.particle.distance = 10;
+explosion.particle.life = 1;
+explosion.particle.easing = "easeOutExpo";
+explosion.particle.animate.scale = [0.1,0.1,0.1];
+explosion.particle.animate.color = [[1,1,1,10,0],[0,0,10,10,0.2]];
+explosion.particle.animate.dissolve = [[1,0],[1,0.6],[0,0.8]];
+explosion.generator.position = [0,0,20]
+explosion.push();
+```
