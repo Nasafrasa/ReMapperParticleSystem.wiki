@@ -78,7 +78,7 @@ For stars the generator had to produce all the stars instantly, though to preven
 const stars = new ParticleSystem(0,0.02,400);
 stars.generator.name = "StarsPS";
 stars.generator.shape = "Sphere";
-stars.generator.expansion = 7500;
+stars.generator.expansion = [7500,7500,7500];
 stars.particle.distance = 7500;
 stars.particle.life = 1000;
 stars.particle.animate.scale = [7.5,7.5,7.5];
