@@ -17,6 +17,7 @@ fire.push(x => {
     x.animate.localRotation = [[rand(0,180),rand(0,180),rand(0,180),0],[rand(0,180),rand(0,180),rand(0,180),1]]
 });
 ```
+<img width="300" height="auto" src="https://github.com/Nasafrasa/ReMapperParticleSystem/blob/main/Images/fire.gif">
 
 ## Rain
 
@@ -71,6 +72,7 @@ rSwirl.push(x => {
     x.animate.position = [0,0,20]
 })
 ```
+<img width="300" height="auto" src="https://github.com/Nasafrasa/ReMapperParticleSystem/blob/main/Images/rswirl.gif">
 
 ## Stars
 For stars the generator had to produce all the stars instantly, though to prevent lag I set the duration that the generator produces for to 0.02. I set the generator shape to `"Sphere"` to create a sphere of randomly scattered particle around the player, and turn the expansion up to 7500 so the stars would spawn far away from the player. I set the distance of the stars to also 7500 so they won't move over time. I set the life of each particle to 1000, so that they will last 1000 beats before they disappear, and I made the scale of each star pretty big and turned up the color like crazy so you can see the stars since they're so far away. After these steps, I had myself a starry night sky!
@@ -101,3 +103,4 @@ explosion.particle.animate.dissolve = [[1,0],[1,0.6],[0,0.8]];
 explosion.generator.position = [0.6,2,20]
 explosion.push();
 ```
+<img width="300" height="auto" src="https://github.com/Nasafrasa/ReMapperParticleSystem/blob/main/Images/explosion.gif">
