@@ -20,7 +20,21 @@ fire.push(x => {
 
 ## Rain
 
-Placeholder text.
+```ts
+const rain = new ParticleSystem(0,100,1000)
+rain.particle.life = 0.5;
+rain.particle.distance = 1000;
+rain.generator.name = "RainPS";
+rain.generator.shape = "Direction";
+rain.generator.rotation = [180,0,0]
+rain.generator.position = [0.6,60,100]
+rain.generator.scale = [200,15,300]
+rain.particle.animate.color = [1,1,1,0]
+rain.particle.animate.dissolve = [[0.5, 0]]
+rain.push(x => {
+    x.scale = [1 / 15, 20, 1 / 15];
+});
+```
 
 ## Fireflies
 How I made this fireflies effect is by starting off by making a `"Field"` particle system, this makes all particles in a specific region to spawn and despawn, which is what we want for this effect. So I set the scale of the generator to a large area for the particles to spawn in, and then center the generator far in front of the player. The lifespan of each particle will have to be relatively short, so I set each particle's lifespan to 4. After each particle will spawn, they will move 1 unit in an direction, along with a dissolve animation to fade the particles in, a color animation to animate the brightness of the fireflies, and set the scale of each particle to be small. After all of these steps you have an effect that looks like fireflies!
