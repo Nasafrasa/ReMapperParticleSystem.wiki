@@ -4,7 +4,7 @@ This is the documentation for all the features this repository has. If you find 
 
 There are planned features for the future, such as:
 - Access to properties per particle (ex. random values for every particle)
-- Note, Bomb, and Geometry support
+- Geometry support
 
 ### Installation
 
