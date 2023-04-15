@@ -25,6 +25,7 @@ fire.push(x => {
 const rain = new ParticleSystem(0, 100, 1000)
 rain.particle.life = 0.5;
 rain.particle.distance = 1000;
+rain.particle.wallScale = [1 / 15, 20, 1 / 15];
 rain.generator.name = "RainPS";
 rain.generator.shape = "Direction";
 rain.generator.rotation = [180, 0, 0]
@@ -32,9 +33,7 @@ rain.generator.position = [0.6, 60, 100]
 rain.generator.scale = [200, 15, 300]
 rain.particle.animate.color = [1, 1, 1, 0]
 rain.particle.animate.dissolve = [[0.5, 0]]
-rain.push(x => {
-    x.scale = [1 / 15, 20, 1 / 15];
-});
+rain.push();
 ```
 
 ## Fireflies
