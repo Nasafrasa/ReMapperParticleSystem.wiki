@@ -21,11 +21,32 @@ The easing of each particle from start to end.
 PS.particle.easing = "easeOutExpo"; // Each particle will have an easing of "easeInOutExpo"
 ```
 
+### `noteDirection`
+
+The direction of the note. Only works for "Note" generator type.
+```ts
+PS.particle.noteDirection = CUT.DOT; // Each particle will have a cut direction of a dot note
+```
+
+### `wallScale`
+
+The scale of the wall. Only works for "Wall" generator type.
+```ts
+PS.particle.wallScale = [2,2,2]; // Each particle will have wall scale of [2, 2, 2]
+```
+
 ### `animate.dissolve`
 
 Animates the dissolve of each particle.
 ```ts
 PS.particle.animate.dissolve = [[0,0],[1,0.2],[0,1]]; // Each particle will have a dissolve animation of [[0,0],[1,0.2],[0,1]]
+```
+
+### `animate.dissolveArrow`
+
+Animates the dissolve of each particle's arrow. Only works for "Note" and "Bomb" generator type.
+```ts
+PS.particle.animate.dissolveArrow = [[0,0],[1,0.5],[0,1]]; // Each particle will have a dissolve arrow animation of [[0,0],[1,0.2],[0,1]]
 ```
 
 ### `animate.color`
