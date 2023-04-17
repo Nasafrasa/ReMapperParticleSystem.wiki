@@ -1,7 +1,7 @@
 Here are a few pre-made effects I made using the particle system. These are meant to be examples of how some effects are made and serve as inspiration or a basis for other effects you might make. I encourage you to play round with different properties of each effect, change the generator shape, change the color or scale animation, change the expansion, or anything property, and see what happens!
 
 ## Fire
-
+It's basically just the nootils fire but I used this particle system to make it.
 ```ts
 const fire = new ParticleSystem(0, 100, 600);
 fire.generator.name = "FirePS";
@@ -20,7 +20,7 @@ fire.push(x => {
 <img width="300" height="auto" src="https://github.com/Nasafrasa/ReMapperParticleSystem/blob/main/Images/fire.gif">
 
 ## Rain
-
+This rain is heavily based off (aka transferred into this particle system) of the rain from the beginning of Heliov. You can turn up the intensity by adding more particles
 ```ts
 const rain = new ParticleSystem(0, 100, 1000)
 rain.particle.life = 0.5;
@@ -53,7 +53,7 @@ fireflies.push();
 ```
 
 ## Rainbow Swirl
-
+I've found out that animating the rotation of each particle can make these really cool swirl effects, go try it out yourself!
 ```ts
 const rSwirl = new ParticleSystem(0, 100, 1000)
 rSwirl.particle.distance = 5;
